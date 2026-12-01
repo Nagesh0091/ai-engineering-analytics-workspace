@@ -258,8 +258,4 @@ Not deployed yet. A public demo is planned for Version 0.6.
 
 ---
 
-<<<<<<< HEAD
 **One platform. Four professional roles. Intelligent execution. Complete user control.**
-=======
-**One platform. Four professional roles. Intelligent execution. Complete user control.**
->>>>>>> a9210ac52ddbc9a3cd5186947118256eb8996860
