@@ -182,7 +182,7 @@ Running AI-generated code on user data is the riskiest part of this project, so 
 Each version ends with something that works and can be demonstrated.
 
 ### Version 0.1: Foundation
-- [ ] Repository, README, `.gitignore` and `.env.example`
+- [x] Repository, README, `.gitignore` and `.env.example`
 - [ ] FastAPI project with configuration, logging and a health route
 - [ ] Web app skeleton connected to the API
 
